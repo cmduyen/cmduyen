@@ -1,7 +1,7 @@
-<div align="center">
+### cmduyeen
 
-<img src="https://media.giphy.com/media/7L6MMh5GAN77dvJxOR/giphy.gif" width="300" alt="Shy meme" />
+Minimalist builder & lifelong learner — crafting small, fast tools and writing notes along the way.
 
-### don't look at me, it's so shy bro 👉👈
-
-</div>
+- **Blog & Tools:** [cmduyeen.tech](https://cmduyeen.tech)
+- **X:** [@cmduyeen](https://x.com/cmduyeen)
+- **Focus:** quiet tools · automation · fast web & terminal workflows
